@@ -1,0 +1,5 @@
+#codeigniter 4 ar command list (source => https://www.youtube.com/watch?v=adhDqmbNSwk&list=PLT9miexWCpPVpxg8iQ_YlsxgBEUjANEg-&index=15)
+
+1. amar jodi command line a (tobe total file list dekabe) => ls + enter
+2.amra jodi ai codinatior ar all command list dekte chai => php spark + enter
+3. amra jodi amar project live dekte chai localhost a => php spark serve + enter
