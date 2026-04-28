@@ -1,5 +1,6 @@
 #codeigniter 4 ar command list (source => https://www.youtube.com/watch?v=adhDqmbNSwk&list=PLT9miexWCpPVpxg8iQ_YlsxgBEUjANEg-&index=15)
-Note: ata te kaj korte hole php main file a jodi xamp hoi(C:\xampp\php\php.ini) ai file a (curl) enable thek te hobe means(extension=curl) amon thakbe (;extension=curl) amon thakle ata disable
+Note: ata te kaj korte hole php main file a jodi xamp hoi(C:\xampp\php\php.ini) ai file a (curl) enable thek te hobe means(extension=curl) amon thakbe (;extension=curl) amon thakle ata disable(ata frontend a dekte
+C:\xampp\htdocs\info.php) ai file a (<?php phpinfo();) ata thakle localhost a(http://localhost/info.php) xamp active thakle ai link a click korle (http://localhost/info.php) frontend a deka jabe curl ebable
 
 1. amar jodi command line a (tobe total file list dekabe) => ls + enter
 2.amra jodi ai codinatior ar all command list dekte chai => php spark + enter
